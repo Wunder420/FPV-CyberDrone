@@ -6,8 +6,11 @@ FIRMWARE : A definir
 CONTROLEUR : A definir
 PROTOCOLE RADIO : A definir
 SYSTEME VIDEO : A definir
+Goggles: A definir
+
+
 
 Objectif :
 Documenter les configurations logicielles du drone.
 Rechercher pour trouver une ram optimal pour un temps de réponse optimale au pilotage a haute vitesse
-
+Configuration complémentaire : vérification des paramètres de vol et des connections manettes Goggles drone avant utilisation
