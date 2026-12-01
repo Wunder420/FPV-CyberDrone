@@ -1,0 +1,17 @@
+# Fichiers sensibles pouvant exposer des identifiants
+.env
+.env.*
+credentials.json
+OsEngine.txt
+*.key
+*.pem
+
+# Dossier de logs du projet
+logs/
+
+# Famille de fichiers temporaires
+*.tmp
+
+# Cache Python
+__pycache__/
+*.pyc
