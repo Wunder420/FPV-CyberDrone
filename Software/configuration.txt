@@ -2,7 +2,7 @@ Projet : FPV SpdrDrone
 
 
 SYSTEME : Base Linux
-FIRMWARE : A definir
+FIRMWARE : Version expérimentale optimisée pour le pilotage FPV
 CONTROLEUR : A definir
 PROTOCOLE RADIO : A definir
 SYSTEME VIDEO : A definir
