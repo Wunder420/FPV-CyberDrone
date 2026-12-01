@@ -10,3 +10,6 @@ Le CyberDrone FPV est un drone compact intégrant des composants matériels et l
 Il dispose d'une caméra embarquée, d'une transmission vidéo FPV et d'une configuration optimisée pour la performance.
 Il propose également des fonctionnalités avancées de Red Team pour les tests de sécurité,
 avec un revêtement noir mat adapté à son utilisation nocturne.
+
+
+PS: Mb pour les captures d'écran pris en foutoire, j'ai pas sue m'organiser dans le temps impartie. 
