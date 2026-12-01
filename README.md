@@ -8,6 +8,5 @@ type de pilotage possible.
 
 ## Fonctionnalités du projet
 
-Le CyberDrone FPV est conçu pour intégrer des composants matériels et logiciels permettant le pilotage,
-la transmission en temps réel mais aussi des fonctionalité de red team (vibe fliper zero version drone)
-
+Le CyberDrone FPV intègre des composants matériels et logiciels pour un pilotage performant,
+avec une transmission vidéo FPV et des fonctionnalités avancées de Red team
