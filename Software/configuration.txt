@@ -1,0 +1,13 @@
+Projet : FPV SpdrDrone
+
+
+SYSTEME : Base Linux
+FIRMWARE : A definir
+CONTROLEUR : A definir
+PROTOCOLE RADIO : A definir
+SYSTEME VIDEO : A definir
+
+Objectif :
+Documenter les configurations logicielles du drone.
+Rechercher pour trouver une ram optimal pour un temps de réponse optimale au pilotage a haute vitesse
+
