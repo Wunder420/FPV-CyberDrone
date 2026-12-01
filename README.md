@@ -6,9 +6,7 @@ Ce projet est un but personnel qui va etre developper sur plusieurs mois affin d
 et Software. Le but ici est de proposer une drone compact et rapide doté d'une caméra fpv affin de proposer le meilleure
 type de pilotage possible. 
 
-## Fonctionnalités du projet
-
-Le CyberDrone FPV est un drone compact conçu pour offrir une expérience de pilotage immersive,
-avec une caméra embarquée et une configuration optimisée pour la performance.
-Il permet également il premet solidité et efficatité pour des mission d'infiltration red team et de la récolte d'information
-avec son revetement noir mat, il est parfait pour etre utilisé la nuit. 
+Le CyberDrone FPV est un drone compact intégrant des composants matériels et logiciels pour un pilotage performant.
+Il dispose d'une caméra embarquée, d'une transmission vidéo FPV et d'une configuration optimisée pour la performance.
+Il propose également des fonctionnalités avancées de Red Team pour les tests de sécurité,
+avec un revêtement noir mat adapté à son utilisation nocturne.
