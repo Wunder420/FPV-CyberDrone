@@ -16,3 +16,7 @@
 ## Objectif
 
 Étudier la compatibilité des composants, leurs réactivité, leurs solidité et leurs poids pour un pilotage optimale
+
+
+Edit:
+Matériaux PLA 90 olbigatoire pour le chassis. 
